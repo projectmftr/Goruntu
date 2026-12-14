@@ -1,0 +1,6 @@
+opencv-contrib-python>=4.8   # SIFT, ORB, AKAZE (OpenCV 5'te AKAZE contrib modülünde)
+numpy>=1.24
+scipy>=1.10                  # demet ayarlaması (least_squares) ve rotasyonlar
+pandas>=2.0                  # arayüzdeki tablolar
+streamlit>=1.50              # web arayüzü (isteğe bağlı)
+pytest>=7                    # testler (isteğe bağlı)
